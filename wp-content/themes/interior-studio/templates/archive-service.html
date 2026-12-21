@@ -1,0 +1,67 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"archive-page services-archive","layout":{"type":"constrained"}} -->
+<main class="wp-block-group archive-page services-archive">
+
+    <!-- wp:group {"className":"archive-heading","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group archive-heading">
+
+        <!-- wp:paragraph {"className":"eyebrow"} -->
+        <p class="eyebrow">What we do</p>
+        <!-- /wp:paragraph -->
+
+        <!-- wp:heading {"level":1} -->
+        <h1 class="wp-block-heading">Наші послуги</h1>
+        <!-- /wp:heading -->
+
+        <!-- wp:paragraph -->
+        <p>Від першої ідеї до повної реалізації інтер’єру — ми супроводжуємо кожен етап створення вашого простору.</p>
+        <!-- /wp:paragraph -->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:query {"query":{"inherit":true},"className":"service-query"} -->
+    <div class="wp-block-query service-query">
+
+        <!-- wp:post-template {"className":"service-grid"} -->
+
+            <!-- wp:group {"className":"service-card","layout":{"type":"constrained"}} -->
+            <div class="wp-block-group service-card">
+
+                <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->
+
+                <!-- wp:group {"className":"service-card-content","layout":{"type":"constrained"}} -->
+                <div class="wp-block-group service-card-content">
+
+                    <!-- wp:post-title {"isLink":true,"level":2} /-->
+
+                    <!-- wp:post-excerpt {"moreText":"Детальніше","excerptLength":25} /-->
+
+                </div>
+                <!-- /wp:group -->
+
+            </div>
+            <!-- /wp:group -->
+
+        <!-- /wp:post-template -->
+
+        <!-- wp:query-no-results -->
+            <!-- wp:paragraph -->
+            <p>Поки що послуг немає.</p>
+            <!-- /wp:paragraph -->
+        <!-- /wp:query-no-results -->
+
+        <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+            <!-- wp:query-pagination-previous {"label":"Попередня"} /-->
+            <!-- wp:query-pagination-numbers /-->
+            <!-- wp:query-pagination-next {"label":"Наступна"} /-->
+        <!-- /wp:query-pagination -->
+
+    </div>
+    <!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

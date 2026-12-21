@@ -1,0 +1,51 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"single-project-page","layout":{"type":"constrained"}} -->
+<main class="wp-block-group single-project-page">
+
+    <!-- wp:group {"className":"single-project-heading","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group single-project-heading">
+
+        <!-- wp:post-terms {"term":"project_type","className":"eyebrow"} /-->
+
+        <!-- wp:post-title {"level":1} /-->
+
+        <!-- wp:post-excerpt /-->
+
+        <!-- wp:post-terms {"term":"project_style","className":"project-style-list"} /-->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:post-featured-image {"aspectRatio":"16/9","align":"wide","className":"single-project-image"} /-->
+
+    <!-- wp:group {"className":"single-project-content","layout":{"type":"constrained","contentSize":"760px"}} -->
+    <div class="wp-block-group single-project-content">
+
+        <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:group {"className":"back-to-projects","layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-group back-to-projects">
+
+        <!-- wp:buttons -->
+        <div class="wp-block-buttons">
+
+            <!-- wp:button {"url":"/projects/","className":"is-style-outline"} -->
+            <div class="wp-block-button is-style-outline">
+                <a class="wp-block-button__link wp-element-button" href="/projects/">Усі проєкти</a>
+            </div>
+            <!-- /wp:button -->
+
+        </div>
+        <!-- /wp:buttons -->
+
+    </div>
+    <!-- /wp:group -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
